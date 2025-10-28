@@ -1,0 +1,95 @@
+Manual Procedure 
+
+1) Create multiple passwords with varying complexity
+
+Make 4–5 sample passwords of different strengths. Example:
+
+Weak: password123
+
+Medium: P@ssword
+
+Strong: P@ssW0rd2025!
+
+Very Strong: My$ecure#Key2025!@
+
+Keep these saved in a text file (but don’t use real passwords you personally use).
+
+2) Use uppercase, lowercase, numbers, symbols, and length variations
+
+Try changing:
+
+Uppercase letters → A, B, C
+
+Lowercase letters → a, b, c
+
+Numbers → 0–9
+
+Symbols → ! @ # $ % ^ & *
+
+Length → Make some short (6–8 chars), some long (12–16 chars)
+
+Example variations:
+
+hello123 → weak
+
+Hello@123 → better
+
+H3ll0@2025! → strong
+
+3) Test each password on a password strength checker
+
+Open one of these tools:
+
+https://www.passwordmeter.com
+
+https://howsecureismypassword.net
+
+Enter each password and note:
+
+Strength Score (Weak, Medium, Strong)
+
+Feedback/Comments (e.g., “Too short”, “Add more symbols”, “Good mixture of characters”)
+
+4) Note scores and feedback from the tool
+
+Password (Sample)	Score/Rating	Feedback
+password123	Weak	Add symbols, too common
+P@ssword2025	Medium	Add more unique characters
+My$ecure#Key2025!@	Strong	Excellent password complexity
+
+5) Identify best practices for creating strong passwords
+
+Long passwords (12+ characters) are stronger.
+
+Using numbers, symbols, and uppercase letters increases strength.
+
+Avoid dictionary words and names.
+
+Avoid repeating characters or predictable patterns.
+
+7) Write down tips learned from the evaluation
+
+Use at least one uppercase, lowercase, number, and symbol.
+
+Minimum 12 characters for good protection.
+
+Don’t use personal info (DOB, names).
+
+Change passwords regularly.
+
+Use passphrases like “Mango!Tree#Grows2025”.
+
+8) Research common password attacks
+
+Brute Force Attack:
+Attacker tries all possible combinations until the correct password is found.
+
+Dictionary Attack:
+Attacker uses a list of commonly used passwords or words to guess quickly.
+
+Phishing Attack:
+Tricking users into revealing passwords via fake login pages.
+
+8) Summarize how password complexity affects security
+
+Example: The more complex a password (longer length + mix of characters), the harder it becomes to crack using brute force or dictionary attacks. Simple passwords can be guessed in seconds, while complex ones might take millions of years with modern tools.
